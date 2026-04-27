@@ -1,0 +1,62 @@
+{
+  "appropriateness": {
+    "weight": 0.2,
+    "question": "Were any words slurred or mispronounced?",
+    "metric": "transcription",
+    "choices": [
+      "Most words",
+      "Several words",
+      "Maybe one",
+      "Pronunciation seems fine",
+      "Pronunciation is perfect"
+    ]
+  },
+  "connection": {
+    "weight": 0.2,
+    "question": "How connected do they seem to be to the person they're speaking to? Would you consider the emotional tone of this voice to be:",
+    "metric": "transcription",
+    "choices": [
+      "Very Disconnected",
+      "Disconnected",
+      "Neutral / Not sure",
+      "Connected",
+      "Very Connected"
+    ]
+  },
+  "delivery": {
+    "weight": 0.2,
+    "question": "How would you rate the speakers delivery?",
+    "metric": "transcription",
+    "choices": [
+      "Very unnatural",
+      "Unnatural",
+      "Neutral / Not sure",
+      "Natural",
+      "Very natural"
+    ]
+  },
+  "audio_quality": {
+    "weight": 0.2,
+    "question": "How would you rate the audio quality of the sample? Excellent audio should be clear and free from audio glitches or audio distortions like fuzziness",
+    "metric": "clarity",
+    "choices": [
+      "Very poor",
+      "Poor",
+      "Ok",
+      "Good",
+      "Excellent"
+    ]
+  },
+  "overall": {
+    "weight": 0.2,
+    "question": "Which of the following best matches your overall opinion of this sample:",
+    "metric": "transcription",
+    "choices": [
+      "Very negative",
+      "Negative",
+      "Neutral",
+      "Positive",
+      "Very Positive"
+    ]
+  }
+}
